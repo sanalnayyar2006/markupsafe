@@ -1,3 +1,4 @@
+# Pure-Python fallback, used when the C speedups cannot be built.
 def _escape_inner(s: str, /) -> str:
     return (
         s.replace("&", "&amp;")
